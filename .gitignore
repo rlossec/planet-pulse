@@ -3,6 +3,13 @@ HELP.md
 ## Config Maven
 backend/.mvn/wrapper/maven-wrapper.jar
 
+## Eclipse
+.settings/
+.project
+backend/.classpath
+backend/.project
+backend/.settings/
+
 ### IntelliJ IDEA ###
 .idea
 backend/.idea
@@ -23,7 +30,3 @@ target/
 
 ## Local data downloads
 data/raw/
-
-#config vscode
-.vscode
-

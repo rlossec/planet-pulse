@@ -65,9 +65,37 @@ git clone https://github.com/rlossec/planet-pulse
 cd planet-pulse
 ```
 
+### Environment configuration
+
+Copy `.env.example` to `.env`:
+
+```bash
+cp .env.example .env # Windows `copy .env.example .env`.
+```
+
+Once copied, the two elements to configure are:
+
+- `POSTGRES_PASSWORD`: the password for the PostgreSQL database;
+- `REST_COUNTRIES_API_KEY`: the API key for REST Countries.
+
+The other values in `.env` can generally keep their default/example values.
+
+### Database creation
+
+Run the following script to create the key database elements:
+
+```bash
+bash database/scripts/scenarios/01_full_restart.sh
+```
+
+For more information, see the [database setup guide](database/README.md).
+
+### Launch Backend
+
 To run the backend :
 
 ```bash
+cd backend
 ./mvnw spring-boot:run
 ```
 
