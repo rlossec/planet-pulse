@@ -1,7 +1,7 @@
 import PageComponent from "../../base/PageComponent.js";
 
 export default class MonitoringNotePage extends PageComponent {
-  template() {
+  content() {
     return /*html*/`
 
     <div class="conteneur-principal">
