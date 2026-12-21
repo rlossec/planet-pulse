@@ -1,12 +1,8 @@
+import PageComponent from "../../base/PageComponent.js";
 
-import HeaderComponent from "../../base/HeaderComponent.js";
-import AppComponent from "../../base/AppComponent.js";
-
-export default class MonitoringNotePage extends AppComponent {
-  template() {
-    return `
-
-    <header-component></header-component>
+export default class MonitoringNotePage extends PageComponent {
+  content() {
+    return /*html*/`
 
     <div class="conteneur-principal">
       
