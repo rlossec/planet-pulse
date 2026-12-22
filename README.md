@@ -48,6 +48,8 @@ planet-pulse/
 
 ## Getting Started
 
+This is the short version. For checks see [Getting Started](https://github.com/rlossec/planet-pulse/wiki/Getting-Started) in the wiki.
+
 ### Prerequisites
 
 Make sure the following tools are installed:
@@ -62,6 +64,9 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/rlossec/planet-pulse
+```
+
+```bash
 cd planet-pulse
 ```
 
@@ -96,6 +101,9 @@ To run the backend :
 
 ```bash
 cd backend
+```
+
+```bash
 ./mvnw spring-boot:run
 ```
 
@@ -104,6 +112,13 @@ cd backend
 ### Developer Guide
 
 The [Developer Guide](https://github.com/rlossec/planet-pulse/wiki/Developer-Guide) contains technical information for developers.
+
+### Other pages
+
+- [Architecture](https://github.com/rlossec/planet-pulse/wiki/Architecture)
+- [API Endpoints](https://github.com/rlossec/planet-pulse/wiki/API-Endpoints)
+- [Database scripts](database/README.md)
+- [Data modelling](docs/mcd/README.md)
 
 ## Development
 
