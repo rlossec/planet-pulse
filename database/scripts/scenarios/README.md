@@ -1,6 +1,6 @@
 # Database Scenarios
 
-`database/scripts/test.sh` runs every `*.sh` file in this directory, in filename order. Number scenario files with a two-digit prefix to make the execution order explicit. The full restart runs first because it creates a fresh database for the scenarios that follow.
+`database/scripts/scenarios/test.sh` runs every other `*.sh` file in this directory, in filename order. Number scenario files with a two-digit prefix to make the execution order explicit. The full restart runs first because it creates a fresh database for the scenarios that follow.
 
 | Scenario | What it does |
 | --- | --- |

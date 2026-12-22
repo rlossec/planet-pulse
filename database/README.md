@@ -21,11 +21,11 @@ database/
 │   ├── 04_insert.sh
 │   ├── drop_database.sh
 │   ├── drop_tables.sh
-│   ├── test.sh
 │   └── scenarios/
 │       ├── 01_full_restart.sh
 │       ├── 02_data_restart.sh
 │       ├── 03_tables_restart.sh
+│       ├── test.sh
 │       └── README.md
 └── sql/
     ├── setup/
@@ -83,25 +83,25 @@ Scripts do not contain `BEGIN` / `COMMIT`. The scripts in `scripts/` execute eac
 
 The examples assume that PostgreSQL is installed, `psql` is in the `PATH`, and the commands run in Bash. On Windows, use Git Bash so the scripts can access the Windows installation of `psql`.
 
-The scripts read connection settings only from the `.env` file at the repository root. Copy `.env.example` to `.env` and set `POSTGRES_PASSWORD`. `POSTGRES_HOST`, `POSTGRES_PORT`, `POSTGRES_USER` and `POSTGRES_DB` default to `localhost`, `5432`, `postgres` and `planet_pulse`, respectively. Terminal environment variables are ignored. If `.env` is missing or `POSTGRES_PASSWORD` is empty, the scripts stop and print an error.
+The scripts read connection settings only from the `.env` file at the repository root. See configuration in
 
-The scenarios operate on the database configured in `.env`. The full restart drops that database, and the other scenarios drop and recreate its tables. Do not run them against a database containing data you need. See [`scripts/scenarios/README.md`](scripts/scenarios/README.md) for scenario details and ordering.
+See [`scripts/scenarios/README.md`](scripts/scenarios/README.md) for scenario details and ordering.
 
 ### Run the Steps
 
-| Script                   | Description                                                                |
-| ------------------------ | -------------------------------------------------------------------------- |
-| `00_init.sh`             | Creates the configured database if it does not exist; otherwise skips it  |
-| `01_check_connection.sh` | Runs `checks/dql_check_connection.sql`                                      |
-| `02_create.sh`           | Creates listed feature tables, in dependency order                         |
-| `03_check_tables.sh`     | Reports whether each user table has data                                   |
-| `04_insert.sh`           | Runs listed data scripts, in dependency order                              |
-| `drop_tables.sh`         | Drops listed feature tables in reverse creation order                      |
-| `drop_database.sh`       | Drops the configured database (destructive)                                |
-| `test.sh`                | Runs every `scenarios/*.sh` script in filename order                        |
+| Script                   | Description                                                              |
+| ------------------------ | ------------------------------------------------------------------------ |
+| `00_init.sh`             | Creates the configured database if it does not exist; otherwise skips it |
+| `01_check_connection.sh` | Runs `checks/dql_check_connection.sql`                                   |
+| `02_create.sh`           | Creates listed feature tables, in dependency order                       |
+| `03_check_tables.sh`     | Reports whether each user table has data                                 |
+| `04_insert.sh`           | Runs listed data scripts, in dependency order                            |
+| `drop_tables.sh`         | Drops listed feature tables in reverse creation order                    |
+| `drop_database.sh`       | Drops the configured database (destructive)                              |
+| `scenarios/test.sh`      | Runs every other `scenarios/*.sh` script in filename order               |
 
 ```bash
-bash database/scripts/test.sh
+bash database/scripts/scenarios/test.sh
 ```
 
 For a normal build, run the steps in order:
