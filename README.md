@@ -129,9 +129,3 @@ Contributions should follow the project's development conventions described in t
 ## Project Status
 
 🚧 **In development**
-
-PlanetPulse is currently being developed as a functional prototype.
-
-## License
-
-This project is currently developed as part of the PlanetPulse project.
