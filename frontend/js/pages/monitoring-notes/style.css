@@ -7,13 +7,13 @@ body {
 }
 
 /* je centre le bloc principal avec une largeur maximum */
-.conteneur-principal {
+.main-container {
   max-width: 450px;
   margin: 0 auto;
 }
 
 /* je stylise l'encadrement gris clair du titre de la page */
-.bloc-entete {
+.header-block {
   background-color: #efeeee;
   text-align: center;
   padding: 15px;
@@ -23,7 +23,7 @@ body {
 }
 
 /* je règle la taille et la couleur du h1 dans l'entête */
-.bloc-entete h1 {
+.header-block h1 {
   font-family: 'Montserrat', sans-serif;
   font-size: 18px;
   color: #1A1A1A;
@@ -32,14 +32,14 @@ body {
 }
 
 /* je donne un fond gris et un padding au formulaire */
-.bloc-form {
+.form-block {
   background-color: #efeeee;
   padding: 25px;
   border-radius: 4px;
 }
 
 /* j'espace tout de même chaque ligne de champ verticalement */
-.ligne-form {
+.form-row {
   margin-bottom: 20px;
 }
 
@@ -54,7 +54,7 @@ label {
 }
 
 /* je mets en forme les inputs et le textarea de base */
-.champ-texte {
+.text-field {
   width: 100%;
   font-family: 'Montserrat', sans-serif;
   border: 1px solid #ffffff;
@@ -67,25 +67,25 @@ label {
 }
 
 /* j'adoucis la couleur du texte placeholder */
-.champ-texte::placeholder {
+.text-field::placeholder {
   color: #c4c4c4;
   font-weight: 300;
 }
 
 /* j'autorise l'agrandissement vertical du textarea */
-.zone-texte {
+.textarea-field {
   resize: vertical;
 }
 
 /* je mets les boutons cote à cote avec un espace */
-.conteneur-boutons {
+.buttons-container {
   display: flex;
   gap: 15px;
   margin-top: 25px;
 }
 
 /* je donne la meme base visuelle aux deux boutons */
-.bouton-save, .bouton-cancel {
+.btn-save, .btn-cancel {
   flex: 1;
   font-family: 'Montserrat', sans-serif;
   padding: 12px;
@@ -96,38 +96,38 @@ label {
 }
 
 /* ee coloris le bouton save en vert */
-.bouton-save {
+.btn-save {
   background-color: #588257;
   color: #ffffff;
 }
 
 /* je fonce le bouton save au survol */
-.bouton-save:hover {
+.btn-save:hover {
   background-color: #5b7554;
   text-decoration: underline;
   text-decoration-color: #ffffff;
 }
 
 /* je coloris le bouton cancel en gris */
-.bouton-cancel {
+.btn-cancel {
   background-color: #cccc;
   color: #111111;
 }
 
 /* je garde un survol visuellement propre sur le bouton cancel */
-.bouton-cancel:hover {
+.btn-cancel:hover {
   background-color: #cccccc;
   text-decoration: underline;
   text-decoration-color: #111111;
 }
 
 /* je force la bordure rouge sur un champ invalide pour éviter qu’une règle externe comme bootstrap ou le web component n’écrase mon état d’erreur*/
-.champ-texte.champ-erreur {
+.text-field.field-error {
   border: 1px solid #c62828 !important;
 }
 
 /* je force le texte d'erreur en rouge sous le champ concerné (idem ici comme pour au dessus)*/
-.erreur {
+.error-message {
   display: block;
   color: #c62828 !important;
   font-size: 12px;
@@ -141,11 +141,11 @@ label {
     padding: 10px;
   }
 
-  .bloc-form {
+  .form-block {
     padding: 15px;
   }
 
-  .conteneur-boutons {
+  .buttons-container {
     flex-direction: column;
   }
 }
