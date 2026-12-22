@@ -15,11 +15,10 @@ backend/.settings/
 backend/.idea
 backend/*.iml
 
-### Postman ###
+### Tools ###
 .postman
 postman
-
-### VS Code ###
+.dbeaver/
 .vscode/
 
 ## Folder Maven : compile files and tests
