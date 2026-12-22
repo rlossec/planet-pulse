@@ -1,0 +1,1 @@
+SELECT * FROM t_monitoring_notes;
