@@ -1,3 +1,4 @@
+/* je définis la police globale, les marges et le fond blanc de la page */
 body {
   font-family: 'Montserrat', sans-serif;
   margin: 0;
@@ -5,12 +6,14 @@ body {
   background-color: #ffffff;
 }
 
-.conteneur-principal {
+/* je centre le bloc principal avec une largeur maximum */
+.main-container {
   max-width: 450px;
   margin: 0 auto;
 }
 
-.bloc-entete {
+/* je stylise l'encadrement gris clair du titre de la page */
+.header-block {
   background-color: #efeeee;
   text-align: center;
   padding: 15px;
@@ -19,7 +22,8 @@ body {
   margin-bottom: 20px;
 }
 
-.bloc-entete h1 {
+/* je règle la taille et la couleur du h1 dans l'entête */
+.header-block h1 {
   font-family: 'Montserrat', sans-serif;
   font-size: 18px;
   color: #1A1A1A;
@@ -27,16 +31,19 @@ body {
   margin: 0;
 }
 
-.bloc-form {
+/* je donne un fond gris et un padding au formulaire */
+.form-block {
   background-color: #efeeee;
   padding: 25px;
   border-radius: 4px;
 }
 
-.ligne-form {
+/* j'espace tout de même chaque ligne de champ verticalement */
+.form-row {
   margin-bottom: 20px;
 }
 
+/* j'affiche chaque label au-dessus de son champ */
 label {
   display: block;
   font-family: 'Montserrat', sans-serif;
@@ -46,7 +53,8 @@ label {
   margin-bottom: 8px;
 }
 
-.champ-texte {
+/* je mets en forme les inputs et le textarea de base */
+.text-field {
   width: 100%;
   font-family: 'Montserrat', sans-serif;
   border: 1px solid #ffffff;
@@ -58,67 +66,86 @@ label {
   outline: none;
 }
 
-.champ-texte::placeholder {
+/* j'adoucis la couleur du texte placeholder */
+.text-field::placeholder {
   color: #c4c4c4;
   font-weight: 300;
 }
 
-.zone-texte {
+/* j'autorise l'agrandissement vertical du textarea */
+.textarea-field {
   resize: vertical;
 }
 
-.conteneur-boutons {
+/* je mets les boutons cote à cote avec un espace */
+.buttons-container {
   display: flex;
   gap: 15px;
   margin-top: 25px;
 }
 
-.bouton-save,
-.bouton-cancel {
+/* je donne la meme base visuelle aux deux boutons */
+.btn-save, .btn-cancel {
   flex: 1;
   font-family: 'Montserrat', sans-serif;
-  
   padding: 12px;
   border: none;
   border-radius: 6px;
   font-size: 15px;
   cursor: pointer;
-  
 }
 
-.bouton-save {
+/* ee coloris le bouton save en vert */
+.btn-save {
   background-color: #588257;
   color: #ffffff;
 }
 
-.bouton-save:hover {
+/* je fonce le bouton save au survol */
+.btn-save:hover {
   background-color: #5b7554;
-   text-decoration: underline;
+  text-decoration: underline;
   text-decoration-color: #ffffff;
 }
 
-.bouton-cancel {
+/* je coloris le bouton cancel en gris */
+.btn-cancel {
   background-color: #cccc;
   color: #111111;
-
-
 }
-.bouton-cancel:hover {
+
+/* je garde un survol visuellement propre sur le bouton cancel */
+.btn-cancel:hover {
   background-color: #cccccc;
   text-decoration: underline;
   text-decoration-color: #111111;
 }
 
+/* je force la bordure rouge sur un champ invalide pour éviter qu’une règle externe comme bootstrap ou le web component n’écrase mon état d’erreur*/
+.text-field.field-error {
+  border: 1px solid #c62828 !important;
+}
+
+/* je force le texte d'erreur en rouge sous le champ concerné (idem ici comme pour au dessus)*/
+.error-message {
+  display: block;
+  color: #c62828 !important;
+  font-size: 12px;
+  margin-top: 5px;
+  min-height: 15px;
+}
+
+/* j'adapte l'affichage sur les petits écrans avec un media query */
 @media (max-width: 480px) {
   body {
     padding: 10px;
   }
 
-  .bloc-form {
+  .form-block {
     padding: 15px;
   }
 
-  .conteneur-boutons {
+  .buttons-container {
     flex-direction: column;
   }
 }

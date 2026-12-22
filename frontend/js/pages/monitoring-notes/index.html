@@ -3,63 +3,75 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- je definis l'encodage pour que les accents passent bien -->
     <meta charset="UTF-8" />
+    <!-- Je fais en sorte que la page s adapte au mobile -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Create Monitoring note</title>
 
+    <!-- Je charge la police Montserrat depuis Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="s
+    tylesheet">
+
+    <!-- j'importe Bootstrap en local -->
     <link rel="stylesheet" href="../../../vendor/bootstrap/css/bootstrap.min.css" />
 
-
+    <!-- je charge les scripts de base et mon composant de page -->
     <script src="../../../vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
     <script type="module" src="../../../js/pages/import-data/ImportDataPage.js"></script>
-    <link rel="stylesheet" href="style.css">
 
+
+    <!-- je relie mon fichier css principal -->
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    
 
-<header-component></header-component>
+    <!-- j'affiche le header personnalise en haut de la page -->
+    <header-component></header-component>
 
-
-
-
+    <!-- je crée le conteneur principal de la page -->
     <div class="conteneur-principal">
-      
+
+      <!-- je mets le titre de ma page -->
       <div class="bloc-entete">
         <h1><strong>Create monitoring note</strong></h1>
       </div>
 
-      <form class="bloc-form">
-        
+      <!-- je mets un novalidate pour gérer mes propres messages d'erreur en JS -->
+      <form class="bloc-form" id="noteForm" novalidate>
+
+
+        <!-- je crée le champ titre et sa zone d'erreur -->
         <div class="ligne-form">
           <label for="title">Title</label>
           <input type="text" class="champ-texte" id="title" placeholder="Enter the title of the monitoring note">
+          <span class="erreur" id="erreur-title"></span>
         </div>
 
+        <!-- je crée le champ date en texte et sa zone d'erreur -->
         <div class="ligne-form">
           <label for="date">Date</label>
           <input type="text" class="champ-texte" id="date" placeholder="YYYY/MM/DD">
+          <span class="erreur" id="erreur-date"></span>
         </div>
 
+        <!-- je crée le textarea pour le contenu et sa zone d'erreur -->
         <div class="ligne-form">
           <label for="content">Content</label>
           <textarea class="champ-texte zone-texte" id="content" rows="6" placeholder="Enter note details...."></textarea>
+          <span class="erreur" id="erreur-content"></span>
         </div>
 
+        <!-- je place les boutons d'action du formulaire -->
         <div class="conteneur-boutons">
           <button type="submit" class="bouton-save">Save</button>
           <button type="button" class="bouton-cancel">Cancel</button>
         </div>
-
       </form>
     </div>
 
   </body>
 </html>
-
-
-
