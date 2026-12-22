@@ -106,6 +106,19 @@ cd backend
 ```bash
 ./mvnw spring-boot:run
 ```
+### Launch Frontend
+
+The frontend can be served with the [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) extension for VS Code.
+
+1. Open the repository root (`planet-pulse/`) in VS Code.
+2. Create the file `.vscode/settings.json` with this content:
+
+```json
+{
+  "liveServer.settings.root": "/frontend",
+  "liveServer.settings.port": 5500
+}
+```
 
 ## Documentation
 
